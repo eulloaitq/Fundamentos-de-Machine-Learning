@@ -1,0 +1,12 @@
+﻿Indicador,Antes,Después
+Total de registros,541909,392692
+Total de variables,8,9
+Valores faltantes,136534,0
+Registros duplicados,5268,0
+Registros sin cliente,135080,0
+Cantidades negativas,10624,0
+Cantidades iguales a cero,0,0
+Precios negativos,2,0
+Precios iguales a cero,2515,0
+Facturas canceladas (líneas),9288,0
+Clientes identificados,4372,4338

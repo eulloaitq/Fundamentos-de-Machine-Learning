@@ -1,0 +1,5 @@
+﻿Variable,Descripción,Unidad original,Transformación,Uso en K-Means
+CustomerID,Identificador único del cliente,Código,Ninguna,No
+Recency,Días desde la última compra,Días,Log1p y StandardScaler,Sí
+Frequency,Número de facturas diferentes,Facturas,Log1p y StandardScaler,Sí
+Monetary,Importe acumulado de compras positivas,Libras esterlinas,Log1p y StandardScaler,Sí

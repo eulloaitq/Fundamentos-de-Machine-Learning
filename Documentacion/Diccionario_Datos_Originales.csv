@@ -1,0 +1,9 @@
+﻿Variable,Descripción,Naturaleza,Tipo recomendado,Utilidad en el proyecto,Tipo original,Valores nulos,Valores únicos
+InvoiceNo,Identificador de la factura o transacción,Cualitativa nominal,string,Cálculo de frecuencia e identificación de cancelaciones,str,0,25900
+StockCode,Código identificador del producto,Cualitativa nominal,string,Identificación y análisis de productos,str,0,4070
+Description,Descripción del producto,Cualitativa nominal,string,Interpretación y validación de productos,str,1454,4223
+Quantity,Cantidad de unidades de la transacción,Cuantitativa discreta,int64,Cálculo del valor monetario,int64,0,722
+InvoiceDate,Fecha y hora de la transacción,Temporal,datetime64[ns],Cálculo de recencia,str,0,23260
+UnitPrice,Precio unitario en libras esterlinas,Cuantitativa continua,float64,Cálculo del valor monetario,float64,0,1630
+CustomerID,Identificador único del cliente,Cualitativa nominal,string,Agrupación de transacciones por cliente,float64,135080,4372
+Country,País de residencia del cliente,Cualitativa nominal,string,Análisis geográfico complementario,str,0,38
