@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+.conda-env/
+__pycache__/
+.virtual_documents/
