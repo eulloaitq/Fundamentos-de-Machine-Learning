@@ -1,0 +1,3 @@
+﻿Muestra,Ancho,Alto,Total píxeles,Mínimo,Máximo,Media,Mediana,Desviación estándar,Percentil 5,Percentil 25,Percentil 75,Percentil 95
+A,1000,800,800000,37,223,171.4375425,181.0,37.25557577813949,69.0,166.0,193.0,207.0
+B,1000,800,800000,40,239,172.55431125,180.0,37.55191912922858,77.0,161.0,197.0,216.0

@@ -1,0 +1,5 @@
+﻿Muestra,Método,Iniciales,Después de apertura,Después de cierre,Descartados por área,Descartados por borde,Poros válidos,Píxeles válidos,Cobertura (%)
+A,Otsu,125,122,120,68,4,48,75136,9.392
+A,Adaptativo,139,132,131,79,4,48,76272,9.533999999999999
+B,Otsu,191,158,156,104,4,48,70826,8.85325
+B,Adaptativo,153,140,140,88,4,48,71411,8.926375

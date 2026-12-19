@@ -1,0 +1,5 @@
+﻿Muestra,Perfil,Cantidad de píxeles,Intensidad mínima,Intensidad máxima,Intensidad media,Desviación estándar,Rango de intensidad
+A,Horizontal,1000,167,215,192.256,10.482197479536437,48
+A,Vertical,800,154,203,183.20125,11.94835756233885,49
+B,Horizontal,1000,93,227,191.22,19.39158580415743,134
+B,Vertical,800,72,208,181.86,15.65600204394468,136

@@ -1,0 +1,7 @@
+﻿Muestra,Factor,Poros válidos,Cobertura (%),Poros alargados,Alargados (%),Decisión
+A,0.8,48,9.38825,9,18.75,No revisar
+A,1.0,48,9.392,9,18.75,No revisar
+A,1.2,48,9.40975,9,18.75,No revisar
+B,0.8,48,8.84075,38,79.16666666666666,Revisar
+B,1.0,48,8.85325,37,77.08333333333334,Revisar
+B,1.2,48,8.830124999999999,38,79.16666666666666,Revisar
